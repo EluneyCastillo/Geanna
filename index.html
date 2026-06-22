@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <div id="progress-bar"></div>
+  <div id="slide-label"></div>
+
+  <main id="app">
+
+    <!-- ══ SLIDE 1: COVER ══ -->
+    <section class="slide" id="slide-1">
+      <p class="eyebrow">for you, always</p>
+      <h1 class="display">
+        Hey, <em>you</em>
+      </h1>
+      <p class="subtitle">
+        I would love to get to know you even more on our date<br>and discover sides of you that you haven't shown anyone.
+      </p>
+    </section>
+
+    <!-- ══ SLIDE 2: LETTER ══ -->
+    <section class="slide" id="slide-2">
+      <p class="eyebrow">A letter</p>
+      <h2 class="display mid">
+        What I want to <em>tell you</em>
+      </h2>
+      <p class="body-text">
+        I'm grateful for every moment you take to reply and talk to me each day —
+        even when you maybe didn't feel like it.
+        That means more to me than you know.
+      </p>
+      <blockquote class="carta">
+        <p class="carta-text">
+          "This is just a small sign that I'm serious about you
+          and that every kind word I say to you, I truly mean."
+        </p>
+        <footer class="carta-firma">— you know who</footer>
+      </blockquote>
+    </section>
+
+    <!-- ══ SLIDE 3: MOMENTS ══ -->
+    <section class="slide" id="slide-3">
+      <p class="eyebrow">Things I love</p>
+      <h2 class="display mid">
+        About <em>you</em>
+      </h2>
+      <div class="moments-grid">
+
+        <div class="moment">
+          <span class="moment-n">01</span>
+          <p class="moment-title">Your smile</p>
+          <p class="moment-desc">I love seeing you smile — and I hope my silly words or little things I do can bring it out.</p>
+        </div>
+
+        <div class="moment">
+          <span class="moment-n">02</span>
+          <p class="moment-title">The way you think</p>
+          <p class="moment-desc">I love how you handle conversations that could feel uncomfortable. The way you think and act is something else.</p>
+        </div>
+
+        <div class="moment">
+          <span class="moment-n">03</span>
+          <p class="moment-title">Your photos</p>
+          <p class="moment-desc">You're really beautiful — and even more so when you're smiling in the photos you send me.</p>
+        </div>
+
+        <div class="moment">
+          <span class="moment-n">04</span>
+          <p class="moment-title">Every reply</p>
+          <p class="moment-desc">I appreciate every time you take a moment to talk to me, even on the days you had every reason not to.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ SLIDE 4: REASONS ══ -->
+    <section class="slide" id="slide-4">
+      <p class="eyebrow">Why I mean it</p>
+      <h2 class="display mid">
+        I'm <em>serious</em> about this
+      </h2>
+      <ul class="razones">
+        <li>I want to discover sides of you that you haven't shown anyone else yet.</li>
+        <li>Every kind word I say to you — I mean every single one.</li>
+        <li>The way you think and carry yourself in hard conversations amazes me.</li>
+        <li>Your smile, in person and in every photo, makes my day.</li>
+        <li>I notice, I appreciate, and I'm not going anywhere.</li>
+      </ul>
+    </section>
+
+    <!-- ══ SLIDE 5: CLOSING ══ -->
+    <section class="slide" id="slide-5">
+      <span class="heart" aria-hidden="true">♡</span>
+      <h2 class="display">
+        Thank you for <em>existing</em>
+      </h2>
+      <p class="subtitle">
+        For every reply, every smile, every photo.<br>
+        I can't wait for our date.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- NAVIGATION -->
+  <nav id="nav" aria-label="Section navigation">
+    <button id="btn-prev" class="nav-btn" aria-label="Previous" disabled>&#8592;</button>
+    <div id="dots" role="tablist"></div>
+    <button id="btn-next" class="nav-btn" aria-label="Next">&#8594;</button>
+  </nav>
+
+  <script src="main.js"></script>
+</body>
+</html>
